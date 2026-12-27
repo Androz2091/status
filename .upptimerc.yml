@@ -17,6 +17,9 @@ sites:
     url: https://overseerr.androz2091.fr
   - name: FileBrowser
     url: https://cloud.androz2091.fr
+    # TinyAuth returns 401 for unauthenticated monitoring requests.
+    expectedStatusCodes:
+      - 401
   - name: Immich
     url: https://photos.androz2091.fr
   - name: HasteServer
@@ -25,6 +28,9 @@ sites:
     url: https://vault.androz2091.fr
   - name: QBittorrent
     url: https://qbt.androz2091.fr
+    # TinyAuth returns 401 for unauthenticated monitoring requests.
+    expectedStatusCodes:
+      - 401
   - name: Instaddict
     url: https://instaddict.androz2091.fr
   - name: Online Love Calc
