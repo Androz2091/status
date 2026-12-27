@@ -98,11 +98,6 @@ sites:
     # TinyAuth returns 401 for unauthenticated monitoring requests.
     expectedStatusCodes:
       - 401
-  - name: SuperWaymo
-    url: https://superwaymo.androz2091.fr
-    # TinyAuth returns 401 for unauthenticated monitoring requests.
-    expectedStatusCodes:
-      - 401
   - name: TinyAuth
     url: https://auth.androz2091.fr
   - name: Paperless
