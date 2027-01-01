@@ -24,8 +24,6 @@ sites:
     url: https://photos.androz2091.fr
   - name: HasteServer
     url: https://haste.androz2091.fr
-  - name: VaultWarden
-    url: https://vault.androz2091.fr
   - name: QBittorrent
     url: https://qbt.androz2091.fr
     # TinyAuth returns 401 for unauthenticated monitoring requests.
